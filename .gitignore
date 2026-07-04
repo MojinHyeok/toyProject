@@ -1,0 +1,22 @@
+# Hardhat
+node_modules/
+artifacts/
+cache/
+.env
+
+# Maven / Spring Boot
+backend/target/
+backend/.mvn/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
